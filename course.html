@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Code for Professionals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="course-app">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-logo">Claude Code <span>Pro</span></div>
+      </div>
+      <div class="progress-bar-wrap">
+        <div class="progress-label">
+          <span>Progress</span>
+          <span id="progress-label">0/16 lessons</span>
+        </div>
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill" style="width:0%"></div>
+        </div>
+      </div>
+      <nav id="sidebar-nav"></nav>
+    </aside>
+
+    <!-- MAIN -->
+    <main class="course-main">
+      <div class="course-topbar">
+        <div class="topbar-breadcrumb" id="topbar-breadcrumb"></div>
+        <div class="topbar-actions">
+          <button class="mark-complete-btn" id="complete-btn" onclick="markComplete()">Mark Complete</button>
+          <button class="btn-sm primary" onclick="markCompleteAndNext()">Next →</button>
+        </div>
+      </div>
+      <div class="course-content" id="course-content"></div>
+    </main>
+
+  </div>
+  <script src="js/course.js"></script>
+  <script>initCourse();</script>
+</body>
+</html>
